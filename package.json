@@ -1,0 +1,35 @@
+{
+  "dependencies": {
+    "next": "^14.2.35",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "description": "Wasath AI — Indonesian Islamic learning assistant with sourced answers from a curated classical library. Next.js, local corpus retrieval, no API key required.",
+  "devDependencies": {
+    "@types/node": "20.11.30",
+    "@types/react": "18.3.3",
+    "@types/react-dom": "18.3.0",
+    "autoprefixer": "10.4.20",
+    "eslint": "8.57.0",
+    "eslint-config-next": "^14.2.35",
+    "postcss": "8.4.41",
+    "tailwindcss": "3.4.10",
+    "typescript": "5.5.4"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "name": "wasath-ai",
+  "private": true,
+  "scripts": {
+    "build": "next build",
+    "dev": "next dev",
+    "lint": "next lint",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "validate-corpus": "node scripts/validate-corpus.mjs"
+  },
+  "version": "0.1.0",
+  "homepage": "https://wasath.web.id",
+  "license": "MIT"
+}
